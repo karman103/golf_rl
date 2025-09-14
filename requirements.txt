@@ -1,0 +1,7 @@
+torch
+torchvision
+torchaudio
+numpy
+gymnasium
+sai_rl
+stable-baselines3[extra]
